@@ -1,3 +1,3 @@
 # Circuit board assembly
 
-<img src="circuit_board_assembly/circuit_board_assembly (35).PNG" width="400">
+<img src="https://github.com/deltarobotone/images_and_logos/blob/master/circuit_board_assembly/circuit_board_assembly%20(35).PNG" width="400">
