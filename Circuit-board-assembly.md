@@ -1,8 +1,8 @@
 # Circuit board assembly
 
-## Check your tools
+## [Check your tools](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-tools)
 
-## Check your material
+## [Check your parts](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-parts)
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(2).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(2).PNG) 
 
 ## Step 1: Start with the front
