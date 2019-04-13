@@ -1,8 +1,12 @@
 # Check your tools
 For building your robot you have to organize some tools first. This page gives you the information which tools you need for the different assembly tasks.
-First Header | Second Header
------------- | -------------
-Content from cell 1 | [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(1).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(1).PNG)
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(1).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(1).PNG)
 
 # Soldering
 [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(3).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(3).PNG)
