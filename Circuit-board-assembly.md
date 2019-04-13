@@ -1,11 +1,10 @@
 # Circuit board assembly
+Welcome to the circuit board assembly wiki. This page is a step by step tutorial to make the soldering task more easy and comfortable. Usually you need 2-3 hours at the first time if you have experience in soldering and you don't make a mistake. Beginnes should take 1-2 hours more to get a fully assembled circuit board.
 
-## [Check your tools](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-tools)
+## Step 1: Check your tools and your parts first
+Please check [your tools](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-tools) and [your parts](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-parts) before you start with the circuit board assembly task.
 
-## [Check your parts](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-parts)
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(2).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(2).PNG) 
-
-## Step 1: Start with the front
+## Step 2: Start with the front
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(3).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(3).PNG) 
 
 ## Step 2: Placing and soldering of resistors
