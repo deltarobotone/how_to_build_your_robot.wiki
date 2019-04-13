@@ -13,7 +13,7 @@ The layers of this robot are basicly made of plywood and acrylic glas. The produ
 
 # Layers parts
 
-| Number | Tool | Image | Information |
+| Number | Part | Image | Information |
 | --- | --- | --- | --- |
 | 1x | Baselayer | [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(3).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(3).PNG)|Part is required, Recommended Material: Plywood or acrylic glas (Colour)|
 | 1x | Servolayer1 |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(4).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(4).PNG)|Part is required, Recommended Material: Plywood (coloured in gray)|
