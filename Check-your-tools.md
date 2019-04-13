@@ -4,9 +4,9 @@ For building your robot you have to organize some tools first. This page gives y
 | Command | Description |
 | --- | --- |
 | git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| git diff | [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(1).PNG" width="50">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(1).PNG) |
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(1).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(1).PNG)
+
 
 # Soldering
 [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(3).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(3).PNG)
