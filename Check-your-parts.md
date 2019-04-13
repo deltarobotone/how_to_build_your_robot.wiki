@@ -1,5 +1,5 @@
 # Check your parts
-Before building your robot please check if all of the parts are in your area! Follow the links to open the part list pages by clicking the name or image!
+Before building your robot please check if all of the parts are there! Follow the links to open the part list pages by clicking the name or image!
 
 | Part| Image|
 | --- | --- |
