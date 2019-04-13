@@ -3,6 +3,6 @@ For building your robot you have to check your parts.
 
 | Part| Image|
 | --- | --- |
-| [Layers]() | |
-| [Electronic parts]() | |
-| [Mechanic parts]() | |
+| [Layers](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Layers-parts) | [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_colors/layers_colors%20(7).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_colors/layers_colors%20(7).PNG) |
+| [Electronic parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts) | [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(2).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(2).PNG) |
+| [Mechanic parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Mechanic-parts) | [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(7).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(7).PNG) |
