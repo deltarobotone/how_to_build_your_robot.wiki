@@ -1,7 +1,7 @@
 # Check your tools
 For building your robot you have to organize some tools first. This page gives you the information which tools you need for the different assembly tasks.
 
-# Soldering
+# Circuit board assembly
 
 | Tool| Image|Information
 | --- | --- | --- |
