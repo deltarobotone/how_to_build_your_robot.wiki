@@ -1,1 +1,0 @@
-# Servo motor preparation
