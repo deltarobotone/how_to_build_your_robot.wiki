@@ -5,7 +5,8 @@ Welcome to the circuit board assembly wiki. This page is a step by step tutorial
 Please check [your tools](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-tools) and [your parts](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-parts) before you start with the circuit board assembly task.
 
 ## Step 2: Take your circuit board
-Place the ciruit board to the position which is shown in the following image (front view). Now you can start placing electronic parts in the order of this tutorial. Please soldering the parts at the end of every step. This means you can heat up you soldering iron.
+Place the ciruit board to the position which is shown in the following image (front view). Now you can start placing electronic parts in the order of this tutorial. Please soldering the parts at the end of every step. This means you can heat up you soldering iron!
+
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(3).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(3).PNG) 
 
 ## Step 2: Placing and soldering of resistors
