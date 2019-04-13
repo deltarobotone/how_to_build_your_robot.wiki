@@ -40,7 +40,14 @@ The first parts are the resistors because there are the lowest on this board.
 * Number: 1
 * Code: blue, gray, brown, gold
 * Position: R23
-***
+
+<div class="panel panel-success">
+**Information**
+{: .panel-heading}
+<div class="panel-body">
+Please soldering this parts!
+</div>
+</div>
 ## Step 2: Placing and soldering of pin headers
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(9).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(9).PNG) 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG)
