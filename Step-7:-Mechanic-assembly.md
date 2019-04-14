@@ -18,7 +18,7 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_assembly/mechanic_assembly%20(11).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_assembly/mechanic_assembly%20(11).PNG)
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_assembly/mechanic_assembly%20(12).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_assembly/mechanic_assembly%20(12).PNG)
 
-# Congratulations! You have assembled the circuit board successfully!
+## Congratulations! You have assembled the circuit board successfully!
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_assembly/mechanic_assembly%20(13).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_assembly/mechanic_assembly%20(13).PNG)
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_assembly/mechanic_assembly%20(14).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_assembly/mechanic_assembly%20(14).PNG)
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_assembly/mechanic_assembly%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_assembly/mechanic_assembly%20(15).PNG)
