@@ -13,4 +13,10 @@ the machanic parts of the robot are split in two categories. 3D-Printed parts an
 # Metal parts
 | Number | Part | Image | Information |
 | --- | --- | --- | --- |
-| 3x | Servolink |
+| 3x | Screw |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(2).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(2).PNG)|M5x40mm|
+| 4x | Screw  |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(3).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(3).PNG)|M3x14mm|
+| 4x | Screw|[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(4).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(4).PNG)|M3x6mm|
+| 3x | Screw |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(5).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(5).PNG)|M2.5x6mm|
+| 4x | Spacer |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(6).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(6).PNG)|M3x5mm|
+| 2x | Spacer |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(7).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(7).PNG)|M3x10mm|
+| 3x | Magnet |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(8).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(8).PNG)|Neodymmagnet 2mmx10mm|
