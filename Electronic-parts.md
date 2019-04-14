@@ -1,9 +1,11 @@
 # Electronic parts
 | Number | Part | Image | Information |
 | --- | --- | --- | --- |
-| 1x | Arduino|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(1).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(1).PNG)|Recommended: Arduino UNO Rev3*|
+| 1x | Arduino|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(1).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(1).PNG)|Recommended: Arduino UNO Rev3. Until now there are no other versions are tested. The Pinout could be used with Arduino: Leonardo, ETHERNET, UNO WiFi|
 | 6x | Transistor |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(3).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(3).PNG)|5x Bipolar Transistor [NPN BC 368](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(30).PNG), 1xBipolar Transistor [PNP BC 369](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(29).PNG)|
-| 3x | RGB-LED|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(6).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(6).PNG)||
+| 3x | RGB-LED|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(6).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(6).PNG)|
+Red(620-625 NM, 500-800 MCD, 2.0-2.2V),Green(520-525 NM, 3000-5000 MCD, 3.0-3.2V 
+Blue(465-470NM, 2000-3000MCD, 3.0-3.2V |
 | 1x | Switch|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(8).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(8).PNG)||
 | 1x | Pin sockets|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(9).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(9).PNG)||
 | 3x | MOSFET|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(10).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(10).PNG)||
@@ -24,7 +26,7 @@
 ## HM-10 Bluetooth Low Energy (BLE) 4.0
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(21).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(21).PNG)[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(22).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(22).PNG)
 
-*Until now there are no other versions are tested. The Pinout could be used with Arduino: Leonardo, ETHERNET, UNO WiFi
+
 
 ## HC-05 Bluetooth Classic2.0
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(23).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(23).PNG)[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(24).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(24).PNG)
