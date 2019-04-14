@@ -5,6 +5,7 @@ The 3D-Printed parts of this robot are connected for an optimized production pro
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(2).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(2).PNG)
 ## Cut the small connectors
 Seperate the parts by cutting the small connectors of the package. These have an diameter about two millimeters. To cut these connector you can use a side cutter.
+
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(3).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(3).PNG)
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(4).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(4).PNG)
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(5).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(5).PNG)
@@ -28,6 +29,7 @@ This part includes following mechanic parts:
 ## 3D-Printed parts
 This part includes following mechanic parts:
 * 3 x Pillar
+
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(14).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(14).PNG)
 
 ## Preparate the pillars
