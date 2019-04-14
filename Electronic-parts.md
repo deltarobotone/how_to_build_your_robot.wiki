@@ -19,12 +19,11 @@
 | 3x | Servo|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(26).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(26).PNG)|Digital Servomotor<br>Recommended: Tower Pro MG91<br>Gear: Metal<br>Dimension: 22.8x12x31 mm<br>Torque: 2.2kg/cm (4.8v)<br>Speed: 0.13sec/60degree (4.8v)<br>Voltage: 4.8~6.6v|
 | 3x | Servohorn|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(27).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(27).PNG)|Servohorn (Tower Pro MG91)<br>The links of the robot are designed for this parts!|
 
-# Bluetooth-Modules
+# Bluetooth-Modules (Optional)
+This robot could be used with two kinds of Bluetooth-Modules. The Version HM-10 is needed for the communication to newer devices because they don't support Bluetooth 2.0 anymore. If you want to develop an application for apple devices you have to choose the HM-10. It's more complex to develop an BLE application so the robot supports the HC-05 Bluetooth-Module for a quite easier usage. The HC-05 is more common so there are more tutorials and examples availible. You could choose your way to communicate with this robot because ist optional and pluggable. The easy protocol which the robot use to transfer the data is still the same on booth modultypes because the two modules convert the Bluetoothsignal to an "arduino friendly" serial communication the protocol is based of.
 
 ## HM-10 Bluetooth Low Energy (BLE) 4.0
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(21).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(21).PNG)[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(22).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(22).PNG)
 
-
-
-## HC-05 Bluetooth Classic2.0
+## HC-05 Bluetooth Classic 2.0
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(23).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(23).PNG)[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(24).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(24).PNG)
