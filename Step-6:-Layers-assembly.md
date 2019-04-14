@@ -31,12 +31,12 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 ## Step 6: Magnets
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(24).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(24).PNG)
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(25).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(25).PNG)
-[<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(26).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(26).PNG)
 ## Step 7: Connect layers with some glue
+[<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(26).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(26).PNG)
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(27).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(27).PNG)
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(28).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(28).PNG)
 ## Step 8: Mount Toplayer
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(29).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(29).PNG)
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(30).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(30).PNG)
-# Congratulations! You have assembled the layers successfully!
+## Congratulations! You have assembled the layers successfully!
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(31).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(31).PNG)
