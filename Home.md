@@ -10,7 +10,7 @@ Welcome! This wiki gives you all the information you need to build your Delta-Ro
 
 ***[Step 3 - Circuit board assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Circuit-board-assembly)***
 
-***[Step 4 - Install the library]()***
+***[Step 4 - Install the library](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Install-the-library)***
 
 ***[Step 5 - Servo assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Servo-assembly)***
 
