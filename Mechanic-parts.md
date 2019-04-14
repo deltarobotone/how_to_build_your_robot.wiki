@@ -1,6 +1,6 @@
 # Mechanic parts
 
-the machanic parts of the robot are split in two categories. 3D-Printed parts and metal parts. To reduce the printing costs the parts are connected to a linked part for the movable parts of the robot and another part including the  pillars. Because of that you have to seperate them first follow this [>>>link<<<] for a short introduction of seperating the printed parts.
+the machanic parts of the robot are split in two categories. 3D-Printed parts and metal parts. To reduce the printing costs the parts are connected to a linked part for the movable parts of the robot and another part including the  pillars. Because of that you have to seperate them first follow this [>>>link<<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Seperate-printed-parts) for a short introduction of seperating the printed parts.
 
 # 3D-Printed parts
 | Number | Part | Image | Information |
