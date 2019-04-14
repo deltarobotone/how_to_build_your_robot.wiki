@@ -34,4 +34,4 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(24).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(24).PNG)
 ## Step 5.12: Deconnect the servo motors
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(2).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(2).PNG)
-## Congratulations! You have assembled the layers successfully!
+## Congratulations! You have assembled the servos successfully!
