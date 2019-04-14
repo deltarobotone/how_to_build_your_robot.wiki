@@ -1,7 +1,7 @@
 # Layers assembly
 
 ## Step 1: Check your tools and your parts
-Please check [your tools](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-tools) and [your parts](https://github.com/deltarobotone/how_to_build_your_delta_robot_one/wiki/Check-your-parts) before you start with the layers assembly task.
+Please check [your tools](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-tools) and [your parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-parts) before you start with the layers assembly task.
 
 ## Step 2: Mounting the first layers
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(1).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(1).PNG)
