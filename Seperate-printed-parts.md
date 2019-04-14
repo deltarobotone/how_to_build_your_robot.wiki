@@ -19,7 +19,7 @@ This part includes following mechanic parts:
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(7).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(7).PNG)
 
-## Take your second 3D-Printed-Package
+## Take the second 3D-Printed-Package
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(11).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(11).PNG)
 
 ## Cut the small connector
