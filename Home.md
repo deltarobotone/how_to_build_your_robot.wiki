@@ -4,7 +4,7 @@ Welcome! This wiki gives you all the information you need to build your Delta-Ro
 
 # Steps
 
-***[Step 1 - Check your tools](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-tools)***
+****[Step 1 - Check your tools](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-tools)
 
 ***[Step 2 - Check your parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-2:-Check-your-parts)***
 
