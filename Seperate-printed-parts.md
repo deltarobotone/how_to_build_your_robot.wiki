@@ -15,6 +15,7 @@ This part includes following mechanic parts:
 * 3 x Servolink
 * 6 x Effektorlink
 * 1 x Effektor
+
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(7).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(7).PNG)
 
 ## Take your second 3D-Printed-Package
