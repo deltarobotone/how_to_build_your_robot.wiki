@@ -1,14 +1,19 @@
 # Welcome robot friends! 
+
 First we would like to introduce this smart little   robot. His name is „One“ because he combines a lot of technical topics in one single system.
+
 This kind of robot is called delta and it belongs to the family of parallel robots. 
 Delta-Robot One is designed for education. Everyone who likes to learn something about robotics can take a look at 
-different fields - electronics, mechanics and informatics. 
+different fields - electronics, mechanics and informatics.
+ 
 The usage is quite easy, so everyone is invited to have some time with this smart robot. 
 The arduino based system helps you to do the first steps easily. If you would like to go more into detail you can do this without any problem because the software is open source.
 
 # How to build your robot?
 Delta-Robot One is designed as a kit. You have to do some assembly steps on your own. 
+
 The layer system of the body and a clickable mechanical solution make the assembly fast and easy. A structured circuit board makes the soldering more comfortable. Choose the colour   of some parts to give the robot an individual look. 
+
 All in all building the robot provides you with a short practical, educational and interesting experience.
 
 Now it‘s time to build your own One!
