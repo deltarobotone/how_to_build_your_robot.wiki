@@ -2,7 +2,6 @@
 | Number | Part | Image | Information |
 | --- | --- | --- | --- |
 | 1x | Arduino|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(1).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(1).PNG)|Recommended: Arduino UNO Rev3<br>Until now there are no other versions are tested. The Pinout could be used with Arduino: Leonardo, ETHERNET, UNO WiFi|
-
 | 5x | Transistor NPN |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(3).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(3).PNG)| Bipolar Transistor [NPN BC 368](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(30).PNG)|
 | 1x | Transistor PNP |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(3).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(3).PNG)| 
 Bipolar Transistor [PNP BC 369](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(29).PNG)|
