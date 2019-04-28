@@ -27,4 +27,4 @@ The layers of this robot are basicly made of plywood and acrylic glas. The produ
 | 1x | Drawinglayer |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(13).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(13).PNG)|Part is optional<br>Recommended material:<br>Plywood (coloured in gray)|
 | 1x | Placelayer |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(14).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_wood/layers_wood%20(14).PNG)|Part is optional<br>Recommended material:<br>Plywood (coloured in gray)|
 
-## Next -> [Electronic parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)
+## [Next -> Electronic parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)
