@@ -33,3 +33,5 @@ This robot could be used with two kinds of Bluetooth-Modules. The Version HM-10 
 
 ## HC-05 Bluetooth Classic 2.0
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(23).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(23).PNG)[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(24).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(24).PNG)
+
+## Next -> [Mechanic parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Mechanic-parts)
