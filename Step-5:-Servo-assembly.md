@@ -1,37 +1,59 @@
 Please check [your tools](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-tools) and [your parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-parts) before you start with the servo assembly task.
 ## Step 5.1: Take the servo motors
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(1).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(1).PNG)
+***
 ## Step 5.2: Connect the servos
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(2).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(2).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(3).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(3).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(4).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(4).PNG)
+***
 ## Step 5.3: Prepare the Servolinks
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(11).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(11).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(10).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(10).PNG)
+***
 ## Step 5.4: Setupposition 0.0°
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(5).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(5).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(6).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(6).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(7).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(7).PNG)
+***
 ## Step 5.5: Put on the Servolinks
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(8).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(8).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(13).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(13).PNG)
+***
 ## Step 5.6: Correct the position
 
 ## Step 5.7: Setupposition 45.0°
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(15).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(16).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(16).PNG)
+***
 ## Step 5.8: Check the position
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(17).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(17).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(18).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(18).PNG)
+***
 ## Step 5.9: Setupposition 90.0°
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(19).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(19).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(20).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(20).PNG)
+***
 ## Step 5.10: Mount the servolinks
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(21).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(21).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(22).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(22).PNG)
+***
 ## Step 5.11: Mark the servos
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(23).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(23).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(24).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(24).PNG)
+***
 ## Step 5.12: Deconnect the servo motors
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(2).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(2).PNG)
+***
 ## Congratulations! You have assembled the servos successfully!
