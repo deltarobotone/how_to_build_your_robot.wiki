@@ -3,7 +3,7 @@ For building your robot you have to organize some tools first. This page gives y
 
 | Tool| Image|Information
 |-----------------|----------------------|-------------------------------------------|
-| Side cutter | [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(3).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(3).PNG) | circuit board assembly, seperate mechanic|
+| Side cutter | [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(3).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(3).PNG) | circuit board assembly<br>seperate mechanic|
 | Bending helper | [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(4).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(4).PNG) | circuit board assembly |
 | Some solder | [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(6).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(6).PNG) | circuit board assembly |
 | Soldering iron | [<img src="https://github.com/deltarobotone/image_database/blob/master/assembly_tools/assembly_tools%20(7).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/assembly_tools/assembly_tools%20(7).PNG) | circuit board assembly |
