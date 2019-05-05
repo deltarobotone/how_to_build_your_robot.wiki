@@ -31,23 +31,23 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 
 Every robot has different values for servo-offset A,B,C and tcp-offset X,Y,Z because of the variance between the servo motors
 
-Please adjust the offset values to your system properties
+Please adjust the offset values to your system properties<br>
 DeltaRobotOne robot(A,B,C,X,Y,Z,LCD);
 
 If your display doesn't work try adress 0x3F
 
-Create the DeltaRobotOne-Object
-The DeltaRobotOne class includes all basic function of the robot. 
-DeltaRobotOne robot(0, 0, 0, 0, 0, 0, 0x27);
+Create the DeltaRobotOne-Object<br>
+The DeltaRobotOne class includes all basic function of the robot.<br> 
+DeltaRobotOne robot(0, 0, 0, 0, 0, 0, 0x27);<br>
 
-DeltaRobotOne (A,B,C,X,Y,Z,LCD)
-A = Offset Servo A (Degrees) : Default 0
-B = Offset Servo B (Degrees) : Default 0
-C = Offset Servo C (Degrees) : Default 0
-X = Offset TCP X (Millimeters) : Default 0
-Y = Offset TCP Y (Millimeters) : Default 0
-Z = Offset TCP Z (Millimeters) : Default 0
-LCD = I2C Adress Display : Default 0x27  
+DeltaRobotOne (A,B,C,X,Y,Z,LCD)<br>
+A = Offset Servo A (Degrees) : Default 0<br>
+B = Offset Servo B (Degrees) : Default 0<br>
+C = Offset Servo C (Degrees) : Default 0<br>
+X = Offset TCP X (Millimeters) : Default 0<br>
+Y = Offset TCP Y (Millimeters) : Default 0<br>
+Z = Offset TCP Z (Millimeters) : Default 0<br>
+LCD = I2C Adress Display : Default 0x27<br>  
 
 ***
 ## Step 5.7: Setupposition 45.0°
