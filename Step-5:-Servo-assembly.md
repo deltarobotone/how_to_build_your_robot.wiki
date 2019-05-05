@@ -63,7 +63,7 @@ DeltaRobotOne robot(3, -7, 1, 0, 0, 0, 0x27)
 ```
 ***
 
-### The values are unique at every system. From now own you have to set this values in your sketch before using the robot. Don't forget to set the values in the examples of the library.
+### The offset values are unique at every system. From now on you have to set this values in your sketch before using the robot. Don't forget to set the values in the examples of the library.
 
 ***
 ## Step 5.7: Setupposition 45.0°
@@ -99,7 +99,7 @@ Check the position of the servolinks at this position. Take a triangle ruler to 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(17).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(17).PNG)
 ***
 
-### At this point you have a matching zero position and some notes about the not matching 45° and 90°. You have to find the best option to adjust your robot. In the price class of this robot it could be the best to find the lowest difference to to all positions! Adjust the constructor and do the steps again. If you are happy with the positions of the servolinks move on with this tutorial.
+### At this point you have a matching zero position and some notes about the not matching 45° and 90°. You have to find the best option to adjust your robot. In the price class of this robot it could be the best to find the lowest difference to to all positions! Adjust the values and do the steps again. If you are happy with the positions of the servolinks move on with this tutorial.
 
 ***
 
