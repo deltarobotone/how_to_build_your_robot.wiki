@@ -28,6 +28,27 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 ***
 ## Step 5.6: Correct the position
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(15).PNG)
+
+Every robot has different values for servo-offset A,B,C and tcp-offset X,Y,Z because of the variance between the servo motors
+
+Please adjust the offset values to your system properties
+DeltaRobotOne robot(A,B,C,X,Y,Z,LCD);
+
+If your display doesn't work try adress 0x3F
+
+Create the DeltaRobotOne-Object
+The DeltaRobotOne class includes all basic function of the robot. 
+DeltaRobotOne robot(0, 0, 0, 0, 0, 0, 0x27);
+
+DeltaRobotOne (A,B,C,X,Y,Z,LCD)
+A = Offset Servo A (Degrees) : Default 0
+B = Offset Servo B (Degrees) : Default 0
+C = Offset Servo C (Degrees) : Default 0
+X = Offset TCP X (Millimeters) : Default 0
+Y = Offset TCP Y (Millimeters) : Default 0
+Z = Offset TCP Z (Millimeters) : Default 0
+LCD = I2C Adress Display : Default 0x27  
+
 ***
 ## Step 5.7: Setupposition 45.0°
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(15).PNG)
