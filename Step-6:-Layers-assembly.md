@@ -76,7 +76,7 @@ Before using th glue again you have to be careful. Check the last layer position
 
 * Are the encoder and buttons working? 
 * Is here no gab between the layers? 
-*Are the Layers matching around the edge? 
+* Are the layers matching around the edge? 
 
 If there is a gab or the layers don't match check the circuit board. Are there no cables impacted? If the position of the layers are not perfekt release the screws and take the board in a matching position. Make shure that the pin headers of the display are cutted.
 
