@@ -53,7 +53,7 @@ Adjust the values for the servos (offset A,B,C) until all links are in zero posi
 * positive values are clockwise offset
 * negative values are counterclockwise 
 
-** Example: **
+Example:
 
 * Servo A offset +3°
 * Servo B offset -7°
