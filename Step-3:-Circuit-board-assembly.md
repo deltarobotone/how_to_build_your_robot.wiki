@@ -99,4 +99,3 @@ The first parts are the resistors because there are the lowest on this board.
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(33).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(33).PNG) 
 ***
 ## Congratulations! You have assembled the circuit board successfully!
-## [Next -> Step 5: Servo assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-5:-Servo-assembly)
