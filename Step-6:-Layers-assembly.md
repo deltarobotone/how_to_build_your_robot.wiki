@@ -78,9 +78,8 @@ Before using th glue again you have to be careful. Check the last layer position
 * Is here no gab between the layers? 
 * Are the layers matching around the edge? 
 
-If there is a gab or the layers don't match check the circuit board. Are there no cables impacted? If the position of the layers are not perfekt release the screws and take the board in a matching position. Make shure that the pin headers of the display are cutted.
-
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(32).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(32).PNG)
+If there is a gab or the layers don't match check the circuit board. Are there no cables impacted? If the position of the layers are not perfekt release the screws and take the board in a matching position. Make shure that the pin headers of the display are cutted.
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(29).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(29).PNG)
 ***
