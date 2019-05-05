@@ -31,7 +31,7 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 
 The servo motors of this robot are using an integrated control system. So the angles of the servo could not be changed. Because of the differences in production and the shaft of the servo this step is required for a better positioning of the robot tool center point (tcp).
 
-In the most cases the servolinks are not matching perfectly to the zero position shown in the picture. So you have to adjust to match the zero position. In this step some values at the constructor of the API-Class DeltaRobotOne has to be modified. 
+In the most cases the servolinks are not matching perfectly to the zero position shown in the picture. So you have to adjust for a match with the zero position. In this step some values at the constructor of the API-Class DeltaRobotOne has to be modified. 
 
 DeltaRobotOne (A, B, C, X, Y, Z, LCD)<br>
 
