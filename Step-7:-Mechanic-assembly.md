@@ -36,3 +36,5 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_assembly/mechanic_assembly%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_assembly/mechanic_assembly%20(15).PNG)
 ***
 ## Congratulations! You have assembled the mechanic successfully!
+
+## [Next -> Information and links](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Information-and-links)
