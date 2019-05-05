@@ -28,6 +28,10 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(12).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(12).PNG)
 ***
 ## Step 6.4: Mounting the pillars
+Printed parts of this robot are connected for an optimized production process. Please be careful if you seperate the parts. There is a short introduction how to seperate the 3D-Printed parts. If your parts are not seperated follow this link:
+
+>>>seperate printed parts<<<
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(13).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(13).PNG)
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(14).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(14).PNG)
