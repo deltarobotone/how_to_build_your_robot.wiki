@@ -21,6 +21,6 @@ the machanic parts of the robot are split in two categories. 3D-Printed parts an
 | 2x | Spacer |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(7).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(7).PNG)|M3x10mm <br>Circuit board assembly|
 | 3x | Magnet |[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(8).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(8).PNG)|Neodym-Magnet<br>2mmx10mm<br>Layers assembly|
 
-## [Next -> Step 3: Circuit board assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-3:-Circuit-board-assembly)
-
 ## [<- Back Step 2: Check your parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-2:-Check-your-parts)
+
+## [Next -> Step 3: Circuit board assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-3:-Circuit-board-assembly)
