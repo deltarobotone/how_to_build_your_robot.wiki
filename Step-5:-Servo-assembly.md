@@ -110,6 +110,9 @@ Check the position of the servolinks at this position. Take a triangle ruler to 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(22).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(22).PNG)
 ***
 ## Step 5.12: Mark the servos
+
+In step 6 - layers assembly the servo motors are mounted without the circuit board. The offset values are matching with the servo. So you have to make shure that the servos are connect to the right ports again. 
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(23).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(23).PNG)
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(24).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(24).PNG)
