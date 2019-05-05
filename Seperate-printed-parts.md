@@ -36,3 +36,5 @@ This part includes following mechanic parts:
 If you have raw 3D-Printed pillars you have to cut some threads. Use an electric drill with an M5 tool. Use the small drilled hole of the pillars for the M5 threads.
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(15).PNG)
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(16).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(16).PNG)
+
+## [<- Back Step 7: Mechanic assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-7:-Mechanic-assembly)
