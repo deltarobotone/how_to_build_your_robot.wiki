@@ -68,6 +68,20 @@ Printed parts of this robot are connected for an optimized production process. P
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(28).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(28).PNG)
 ***
 ## Step 6.8: Mount Toplayer
+Make shure that there is no more protective film on the layer. Please check on booth sides.
+
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_colors/layers_colors%20(5).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_colors/layers_colors%20(5).PNG)
+
+Before using th glue again you have to be careful. Check the last layer position without glue. 
+
+* Are the encoder and buttons working? 
+* Is here no gab between the layers? 
+*Are the Layers matching around the edge? 
+
+If there is a gab or the layers don't match check the circuit board. Are there no cables impacted? If the position of the layers are not perfekt release the screws and take the board in a matching position. Make shure that the pin headers of the display are cutted.
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(32).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(32).PNG)
+***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(29).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(29).PNG)
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(30).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(30).PNG)
