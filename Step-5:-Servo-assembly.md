@@ -63,8 +63,7 @@ DeltaRobotOne robot(3, -7, 1, 0, 0, 0, 0x27)
 ```
 ***
 
-### The values are unique at every system. From now own you have to set this values in your sketch before using the robot.
-Don't forget to set the values in the examples of the library.****
+### The values are unique at every system. From now own you have to set this values in your sketch before using the robot. Don't forget to set the values in the examples of the library.
 
 ***
 ## Step 5.7: Setupposition 45.0°
