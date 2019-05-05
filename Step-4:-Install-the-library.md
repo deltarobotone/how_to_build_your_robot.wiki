@@ -10,7 +10,7 @@ There is a short introduction at the wiki of One system library to install this 
 
 [**>>>install the library<<<**](https://github.com/deltarobotone/one_system_library/wiki/Install-the-library)
 
-Follow the introductions and switch back here...
+Follow the introductions and switch back to this step...
 
 
 
