@@ -34,19 +34,26 @@ The servo motors of this robot are using an integrated control system. So the an
 In the most cases the servolinks are not matching perfectly to the zero position shown in the picture. So you have to adjust to match the zero position. In this step some values at the constructor of the API-Class DeltaRobotOne has to be modified. 
 
 DeltaRobotOne (A, B, C, X, Y, Z, LCD)<br>
+
 A = Offset Servo A (Degrees) : Default 0<br>
+
 B = Offset Servo B (Degrees) : Default 0<br>
+
 C = Offset Servo C (Degrees) : Default 0<br>
+
 X = Offset TCP X (Millimeters) : Default 0<br>
+
 Y = Offset TCP Y (Millimeters) : Default 0<br>
+
 Z = Offset TCP Z (Millimeters) : Default 0<br>
+
 LCD = I2C Adress Display : Default 0x27 / If your display doesn't work try adress 0x3F<br> 
 
 Adjust the values for the servos (offset A,B,C) until all links are in zero position or near them.
 * positive values are clockwise offset
 * negative values are counterclockwise 
 
-**Example: **
+** Example: **
 * Servo A offset +3°
 * Servo B offset -7°
 * Servo C offset +1°
@@ -55,7 +62,7 @@ Adjust the values for the servos (offset A,B,C) until all links are in zero posi
 DeltaRobotOne robot(3, -7, 1, 0, 0, 0, 0x27)
 ```
 
->The values are unique at every system. From now own you have to set this values in your sketch before using the rpbot.
+>The values are unique at every system. From now own you have to set this values in your sketch before using the robot.
 Don't forget to set the values in the examples of the library.
 
 ***
