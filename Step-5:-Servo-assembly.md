@@ -75,6 +75,9 @@ Move the servolinks into 45° position by clicking the encoder button
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(16).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(16).PNG)
 ***
 ## Step 5.8: Check the position
+
+Check the position of the servolinks at this position. Take a triangle ruler to do this step. In the best case this position ist matching 45° angle. If there is difference please note them and move on with the assembly.
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(16).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(16).PNG)
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(17).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(17).PNG)
@@ -85,23 +88,30 @@ Move the servolinks into 45° position by clicking the encoder button
 
 Move the servolinks into 90° position by clicking the encoder button
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(17).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(17).PNG)
-***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(19).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(19).PNG)
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(20).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(20).PNG)
 ***
-## Step 5.10: Mount the servolinks
+## Step 5.10: Check the position
+
+Check the position of the servolinks at this position. Take a triangle ruler to do this step. In the best case this position ist matching 90° angle. If there is difference please note them and move on with the assembly.
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(17).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(17).PNG)
+***
+
+>At this point you have a matching zero position and some notes about the not matching 45° and 90°. You have to find the best option to adjust your robot. In the price class of this robot it could be the best to find the lowest difference to to all positions! Adjust the constructor and do the steps again. If you are happy with the positions of the servolinks move on with this tutorial.
+
+## Step 5.11: Mount the servolinks
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(21).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(21).PNG)
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(22).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(22).PNG)
 ***
-## Step 5.11: Mark the servos
+## Step 5.12: Mark the servos
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(23).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(23).PNG)
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(24).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(24).PNG)
 ***
-## Step 5.12: Deconnect the servo motors
+## Step 5.13: Deconnect the servo motors
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(2).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(2).PNG)
 ***
 ## Congratulations! You have assembled the servos successfully!
