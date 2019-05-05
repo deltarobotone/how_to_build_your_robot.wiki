@@ -10,7 +10,9 @@ There is a short introduction at the wiki of One system library to install this 
 
 [**>>>install the library<<<**](https://github.com/deltarobotone/one_system_library/wiki/Install-the-library)
 
-Follow the introductions and switch back to this step...
+Follow the introductions and install the **FullSystemDemo!**
+
+## [Next -> Step 5: Servo assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-5:-Servo-assembly)
 
 
 
