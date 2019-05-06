@@ -74,7 +74,9 @@ The first parts are the resistors because there are the lowest on this board.
 ## Step 3.6: Placing and soldering of capacitor
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(16).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(16).PNG)
 * C1 - C4: Capacitor 1000 uF @ 10 V<br>
-* **Attention: Please check the right position of anode(+) and cathode(-)**
+* **Attention: Please check the right position of cathode(-) and anode(+) **
+* **Cathode(-) short pin -> check position on the circuit board **
+* **Anode(+) long pin -> check position on the circuit board**
 ***
 ## Step 3.7: Placing and soldering of rotatory encoder
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(17).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(17).PNG)
