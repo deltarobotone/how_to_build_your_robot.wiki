@@ -45,7 +45,7 @@ The first parts are the resistors because there are the lowest on this board.
 
 **Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
 
-> **For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
+> **For HC-05 place J3 on the front side and for HM-10 place J3 on the back side of the board**
 *** 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG)
 * J4: 6-Pint & 8-Pin Straight Pin-Header
@@ -78,9 +78,9 @@ The first parts are the resistors because there are the lowest on this board.
 ***
 ## Step 3.6: Placing and soldering of capacitor
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(16).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(16).PNG)
-* C1 - C4: Capacitor 1000 uF @ 10 V<br>
+* C1 - C4: Capacitor 1000 uF @ 10 V
 
-** Attention: Please check the right position of cathode(-) and anode(+) **
+**Attention: Please check the right position of cathode(-) and anode(+)**
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(30).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(30).PNG)
 
@@ -106,15 +106,17 @@ Anode(+) long pin -> check position on the circuit board
 
 **Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
 
-> **For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
+> **For HC-05 place J3 on the front side and for HM-10 place J3 on the back side of the board**
 ***
 ## Step 3.12: Placing and soldering of leds
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG)
 * LED 1, 2, 3: RGB-LED
 
-**Attention: Please check the right pin positions. The LED's have a flat side wich is also marked on the board.**
+**Attention: Please check the right pin positions.**
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(29).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(29).PNG)
+
+> The LED's have a flat side. This mark is also shown on the board.
 ***
 ## Step 3.13: Prepare and mount the the display
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(23).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(23).PNG)
