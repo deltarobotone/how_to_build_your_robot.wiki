@@ -52,7 +52,7 @@ LCD = I2C Adress Display : Default 0x27 / If your display doesn't work try adres
 ## Steps to adjust the servo motors
 
 1. **Load the sketch with the new values on the arduion system (FullSystemDemo)**
-2. **Navigate to setupposition. Set 0.0° position**
+2. **Navigate to setupposition. The display show 0.0 position for every servo!**
 3. **Check the positions of the three servos. Are the links in zero position?**
 4. **Adjust the values for the servos (offset A,B,C)**
 5. **Repeat this steps until the servolinks match the zero position or they are in nearest possible position to zero!**
