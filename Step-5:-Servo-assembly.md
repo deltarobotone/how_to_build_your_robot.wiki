@@ -29,9 +29,9 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 ## Step 5.6: Correct the position
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(15).PNG)
 
-The servo motors of this robot are using an integrated control system. So the angles of the servo could not be changed. Because of the differences in production and the shaft of the servo this step is required for a better positioning of the robot tool center point (tcp).
+The servo motors of this robot are using an integrated control system without an access for users. Because of this the servo motors have to be adjust by the robot software. Because of the production process and the shaft form this step is required for a better positioning of the robot tool center point (tcp).
 
-In the most cases the servolinks are not matching perfectly to the zero position shown in the picture. So you have to adjust for a match with the zero position. In this step some values at the constructor of the API-Class DeltaRobotOne has to be modified. 
+In the most cases the servolinks don*t match to the zero position perfectly like in the picture. So you have to adjust some offset values. In this step you learn how to set the offset values for the servo motors.
 
 DeltaRobotOne (A, B, C, X, Y, Z, LCD)<br>
 
@@ -50,8 +50,10 @@ Z = Offset TCP Z (Millimeters) : Default 0<br>
 LCD = I2C Adress Display : Default 0x27 / If your display doesn't work try adress 0x3F<br> 
 
 Adjust the values for the servos (offset A,B,C) until all links are in zero position or near them.
-* positive values are clockwise offset
-* negative values are counterclockwise 
+* positive value = clockwise offset
+* negative value =counterclockwise offset
+
+** Load the sketch with the new values on the arduion system again! Navigate to setupposition and check if the positions of the three servos are in the zero position. Repeat this steps until the servolinks match the zero position or in the nearest possible position! 
 
 Example:
 
@@ -62,9 +64,12 @@ Example:
 ```c
 DeltaRobotOne robot(3, -7, 1, 0, 0, 0, 0x27)
 ```
+
+** Don't forget to load the sketch on the system every time you change the offset values!
+
 ***
 
-### The offset values are unique at every system. From now on you have to set this values in your sketch before using the robot. Don't forget to set the values in the examples of the library.
+### The offset values are unique for every robot system. From now on you have to set this values in your sketch before using the robot. Don't forget to set the values in the examples of the library.
 
 ***
 ## Step 5.7: Setupposition 45.0°
@@ -77,7 +82,7 @@ Move the servolinks into 45° position by clicking the encoder button
 ***
 ## Step 5.8: Check the position
 
-Check the position of the servolinks at this position. Take a triangle ruler to do this step. In the best case this position ist matching 45° angle. If there is difference please note them and move on with the assembly.
+Check the position of the servolinks at this position. Take a triangle ruler to do this step. In the best case this position ist match 45° angle. If there is difference please note them by value and move on with the assembly.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(16).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(16).PNG)
 ***
@@ -100,7 +105,7 @@ Check the position of the servolinks at this position. Take a triangle ruler to 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(17).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(17).PNG)
 ***
 
-### At this point you have a matching zero position and some notes about the not matching 45° and 90°. You have to find the best option to adjust your robot. In the price class of this robot it could be the best to find the lowest difference to to all positions! Adjust the values and do the steps again. If you are happy with the positions of the servolinks move on with this tutorial.
+### At this point you have a match with the zero position and some notes about 45° and 90° positions. Now you can find the best way to adjust your robot. It could be the best to find the lowest difference to to all positions! Adjust the values and do the steps again. If you are agreed to the positions of the servolinks move on with this tutorial.
 
 ***
 
