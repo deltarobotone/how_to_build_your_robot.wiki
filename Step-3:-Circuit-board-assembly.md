@@ -77,6 +77,8 @@ The first parts are the resistors because there are the lowest on this board.
 * **Attention: Please check the right position of cathode(-) and anode(+) **
 * **Cathode(-) short pin -> check position on the circuit board **
 * **Anode(+) long pin -> check position on the circuit board**
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(30).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(30).PNG)
 ***
 ## Step 3.7: Placing and soldering of rotatory encoder
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(17).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(17).PNG)
@@ -101,6 +103,8 @@ The first parts are the resistors because there are the lowest on this board.
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG)
 * LED 1, 2, 3: RGB-LED
 * **Attention: Please check the right pin positions. The LED's have a flat side wich is also marked on the board.**
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(29).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(29).PNG)
 ***
 ## Step 3.13: Prepare and mount the the display
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(23).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(23).PNG)
