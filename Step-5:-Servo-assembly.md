@@ -26,7 +26,7 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 ***
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(13).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(13).PNG)
 ***
-## Step 5.6: Correct the position
+## Step 5.6: Adjust zero position
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(15).PNG)
 
 The servo motors of this robot are using an integrated control system without an access for users. Because of this the servo motors have to be adjust by the robot software. Because of the production process and the shaft form this step is required for a better positioning of the robot tool center point (tcp).
@@ -48,6 +48,8 @@ Y = Offset TCP Y (Millimeters) : Default 0<br>
 Z = Offset TCP Z (Millimeters) : Default 0<br>
 
 LCD = I2C Adress Display : Default 0x27 / If your display doesn't work try adress 0x3F<br> 
+
+## Steps to adjust the servo motors
 
 1. **Load the sketch with the new values on the arduion system (FullSystemDemo)**
 2. **Navigate to setupposition. Set 0.0° position**
