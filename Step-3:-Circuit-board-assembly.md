@@ -42,7 +42,8 @@ The first parts are the resistors because there are the lowest on this board.
 * J1: 8-Pin sockets
 * J2: 4-Pin sockets
 * J3: 6-Pin sockets
-* **Attention: Please check your bluetooth module first. For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
+* **Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
+* **For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
 *** 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG)
 * J4: 6-Pint & 8-Pin Straight Pin-Header
@@ -89,8 +90,8 @@ The first parts are the resistors because there are the lowest on this board.
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(21).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(21).PNG)
 * Servo A, B, C: 3-Pin header
 * J3: 6-Pin socket
-* **Attention: Please check your bluetooth module first. For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
-> If you have an 20-Pin row cut them into the needed length
+* **Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
+* **For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
 ***
 ## Step 3.12: Placing and soldering of leds
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG)
