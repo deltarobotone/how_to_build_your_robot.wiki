@@ -42,18 +42,22 @@ The first parts are the resistors because there are the lowest on this board.
 * J1: 8-Pin sockets
 * J2: 4-Pin sockets
 * J3: 6-Pin sockets
-* **Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
-* **For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
+
+**Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
+
+> **For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
 *** 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG)
 * J4: 6-Pint & 8-Pin Straight Pin-Header
 * J5: 8-Pint & 10-Pin Straight Pin-Header
+
 > If you have an 20-Pin row cut them into the needed length
 ***
 ## Step 3.4: Placing and soldering of transistors
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(11).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(11).PNG)
 * Q1 - Q5: Bipolar Transistor NPN BC 368
-* **Please check the transistor type before soldering!**
+
+**Please check the transistor type before soldering!**
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(30).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(30).PNG)
 ***
@@ -62,7 +66,8 @@ The first parts are the resistors because there are the lowest on this board.
 ***
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(12).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(12).PNG)
 * Q9: Bipolar Transistor PNP BC 369
-* **Please check the transistor type before soldering!**
+
+**Please check the transistor type before soldering!**
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(29).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(29).PNG)
 ***
@@ -74,7 +79,9 @@ The first parts are the resistors because there are the lowest on this board.
 ## Step 3.6: Placing and soldering of capacitor
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(16).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(16).PNG)
 * C1 - C4: Capacitor 1000 uF @ 10 V<br>
-* ** Attention: Please check the right position of cathode(-) and anode(+) **
+
+** Attention: Please check the right position of cathode(-) and anode(+) **
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(30).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(30).PNG)
 
 > Cathode(-) short pin -> check position on the circuit board<br>
@@ -96,13 +103,16 @@ Anode(+) long pin -> check position on the circuit board
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(21).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(21).PNG)
 * Servo A, B, C: 3-Pin header
 * J3: 6-Pin socket
-* **Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
-* **For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
+
+**Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
+
+> **For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
 ***
 ## Step 3.12: Placing and soldering of leds
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG)
 * LED 1, 2, 3: RGB-LED
-* **Attention: Please check the right pin positions. The LED's have a flat side wich is also marked on the board.**
+
+**Attention: Please check the right pin positions. The LED's have a flat side wich is also marked on the board.**
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(29).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(29).PNG)
 ***
