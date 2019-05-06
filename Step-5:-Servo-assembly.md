@@ -53,7 +53,7 @@ Adjust the values for the servos (offset A,B,C) until all links are in zero posi
 * positive value = clockwise offset
 * negative value =counterclockwise offset
 
-** Load the sketch with the new values on the arduion system again! Navigate to setupposition and check if the positions of the three servos are in the zero position. Repeat this steps until the servolinks match the zero position or in the nearest possible position! 
+**Load the sketch with the new values on the arduion system again! Navigate to setupposition and check if the positions of the three servos are in the zero position. Repeat this steps until the servolinks match the zero position or in the nearest possible position! **
 
 Example:
 
@@ -65,7 +65,7 @@ Example:
 DeltaRobotOne robot(3, -7, 1, 0, 0, 0, 0x27)
 ```
 
-** Don't forget to load the sketch on the system every time you change the offset values!
+**Don't forget to load the sketch on the system every time you change the offset values!**
 
 ***
 
