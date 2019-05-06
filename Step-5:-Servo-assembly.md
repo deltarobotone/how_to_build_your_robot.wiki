@@ -49,13 +49,15 @@ Z = Offset TCP Z (Millimeters) : Default 0<br>
 
 LCD = I2C Adress Display : Default 0x27 / If your display doesn't work try adress 0x3F<br> 
 
-Adjust the values for the servos (offset A,B,C) until all links are in zero position or near them.
-* positive value = clockwise offset
-* negative value =counterclockwise offset
-
-**Load the sketch with the new values on the arduion system again! Navigate to setupposition and check if the positions of the three servos are in zero position. Repeat this steps until the servolinks match the zero position or thy are in nearest possible position to zero!**
+1. Load the sketch with the new values on the arduion system (FullSystemDemo)
+2. Navigate to setupposition. Set 0.0° position
+3. Check the positions of the three servos. Are the links in zero position? 
+4. Adjust the values for the servos (offset A,B,C)
+5. Repeat this steps until the servolinks match the zero position or they are in nearest possible position to zero!
 
 Example:
+* positive value = clockwise offset
+* negative value =counterclockwise offset
 
 * Servo A offset +3°
 * Servo B offset -7°
