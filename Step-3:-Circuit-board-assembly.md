@@ -42,7 +42,6 @@ The first parts are the resistors because there are the lowest on this board.
 * J1: 8-Pin sockets
 * J2: 4-Pin sockets
 * J3: 6-Pin sockets
-***
 **Attention: Please check your bluetooth module first.<br>
 For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
 *** 
@@ -55,7 +54,7 @@ For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(11).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(11).PNG)
 * Q1 - Q5: Bipolar Transistor NPN BC 368
 ***
-**Please check the transistor mark before soldering!**
+**Please check the transistor type before soldering!**<br>
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(30).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(30).PNG)
 ***
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(13).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(13).PNG)
@@ -64,7 +63,7 @@ For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(12).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(12).PNG)
 * Q9: Bipolar Transistor PNP BC 369
 ***
-**Please check the transistor mark before soldering!**
+**Please check the transistor type before soldering!**<br>
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(29).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/electronic_parts/electronic_parts%20(29).PNG)
 ***
 ## Step 3.5: Placing and soldering power plug and switch
@@ -74,10 +73,8 @@ For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board
 ***
 ## Step 3.6: Placing and soldering of capacitor
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(16).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(16).PNG)
-* C1 - C4: Capacitor 1000 uF @ 10 V
-***
+* C1 - C4: Capacitor 1000 uF @ 10 V<br>
 **Attention: Please check the right position of anode(+) and cathode(-)**
-***
 ## Step 3.7: Placing and soldering of rotatory encoder
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(17).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(17).PNG)
 ***
@@ -95,14 +92,12 @@ For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board
 * Servo A, B, C: 3-Pin header
 > If you have an 20-Pin row cut them into the needed length
 * J3: 6-Pin socket
-***
 **Attention: Please check your bluetooth module first.<br>
 For HC-05 place J3 on Front and for HM-10 place J3 on the back side of the board**
 ***
 ## Step 3.12: Placing and soldering of leds
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG)
-LED 1, 2, 3: RGB-LED
-***
+LED 1, 2, 3: RGB-LED<br>
 **Attention: Please check the right pin positions. The LED's have a flat side wich is also marked on the board.**
 ***
 ## Step 3.13: Prepare and mount the the display
