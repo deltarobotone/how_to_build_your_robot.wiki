@@ -1,12 +1,12 @@
-Welcome to the circuit board assembly wiki. This page is a step by step tutorial to make the soldering task more easy and comfortable. Usually you need 2-3 hours if you have experience in soldering and if you don't make a mistake. Beginners should consider 1-2 hours more to get a fully assembled circuit board. Please check [your tools](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-tools) and [your parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-parts) before you start with the circuit board assembly task.
+Welcome to the circuit board assembly. This page is a step by step tutorial to make the soldering task more comfortable. Usually you need 2-3 hours if you have experience in soldering and if you don't make a mistake. Beginners should consider 1-2 hours more to get a fully assembled circuit board. Please check [your tools](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-tools) and [your parts](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-1-:-Check-your-parts) before you start with the circuit board assembly task.
 
 ## Step 3.1: Take your circuit board
-Place the circuit board to the position which is shown in the following image (front view). Now you can start placing electroni parts in the order of this tutorial. Please solder the parts at the end of every step. This means you can heat up you soldering iron!
+Place the circuit board to the position which is shown in the following image (front view). Now you can start placing electronic parts in the order of this tutorial. Please solder the parts at the end of every step. This means you can heat up you soldering iron!
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(3).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(3).PNG) 
 
 ## Step 3.2: Placing and soldering of resistors
-The first parts are the resistors because there are the lowest on this board.
+The first parts are the resistors because they are the lowest on this board.
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(4).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(4).PNG) 
 * Value: 10 kohm 
 * Number: 8
@@ -45,13 +45,13 @@ The first parts are the resistors because there are the lowest on this board.
 
 **Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
 
-> **For HC-05 place J3 on the front side and for HM-10 place J3 on the back side of the board**
+> **HC-05 -> place J3 on the front side of the board<br>HM-10 -> place J3 on the back side of the board**
 *** 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(10).PNG)
-* J4: 6-Pint & 8-Pin Straight Pin-Header
-* J5: 8-Pint & 10-Pin Straight Pin-Header
+* J4: 6-Pin & 8-Pin Straight Pin-Header
+* J5: 8-Pin & 10-Pin Straight Pin-Header
 
-> If you have an 20-Pin row cut them into the needed length
+> If you have a header with 20-Pins cut it into the needed length
 ***
 ## Step 3.4: Placing and soldering of transistors
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(11).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(11).PNG)
@@ -106,8 +106,8 @@ Anode(+) long pin -> check position on the circuit board
 
 **Attention: Please check your bluetooth module first: [>>Link to electronic parts<<](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Electronic-parts)**
 
-> **For HC-05 place J3 on the front side and for HM-10 place J3 on the back side of the board**
-***
+> **HC-05 -> place J3 on the front side of the board<br>HM-10 -> place J3 on the back side of the board**
+*** 
 ## Step 3.12: Placing and soldering of leds
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(22).PNG)
 * LED 1, 2, 3: RGB-LED
