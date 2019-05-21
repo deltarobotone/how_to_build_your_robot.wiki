@@ -68,7 +68,7 @@ Printed parts of this robot are connected for an optimized production process. P
 [<img src="https://github.com/deltarobotone/image_database/blob/master/layers_assembly/layers_assembly%20(28).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_assembly/layers_assembly%20(28).PNG)
 ***
 ## Step 6.8: Mount Toplayer
-Make shure that there is no more protective film on the layer. Please check on booth sides.
+Make shure that there is no protective film on the layer. Please check on booth sides.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_colors/layers_colors%20(5).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/layers_colors/layers_colors%20(5).PNG)
 
