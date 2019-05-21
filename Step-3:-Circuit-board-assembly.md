@@ -7,6 +7,7 @@ Place the circuit board to the position which is shown in the following image (f
 
 ## Step 3.2: Placing and soldering of resistors
 The first parts are the resistors because they are the lowest on this board.
+
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(4).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(4).PNG) 
 * Value: 10 kohm 
 * Number: 8
