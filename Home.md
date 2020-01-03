@@ -23,4 +23,6 @@ Now it‘s time to build your own One!
 
 ****[Step 7 - Mechanic assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-7:-Mechanic-assembly)****
 
+****[Full System Demo](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Full-System-Demo)****
+
 ****[Information and links](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Information-and-links)****
