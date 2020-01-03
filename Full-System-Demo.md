@@ -1,3 +1,8 @@
+# First install One System Library
+
+Follow the instructions for Full System Demo
+[One System Library](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-4:-Install-the-library)
+
 # Interface
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(32).PNG" width="490">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(32).PNG)
