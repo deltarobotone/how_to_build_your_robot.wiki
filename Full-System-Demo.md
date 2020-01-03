@@ -52,4 +52,4 @@ Control an external motor connected on the pinout (M+,M-) of One Circuit Board (
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(10).PNG" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(10).PNG)
 
-This mode is used for servo motor calibration. Press the encoder button to change the angles of the motors. Positions: 0°,45°,90°.
+This mode is used for servo motor calibration. Press the encoder button to change the angles of the motors. Positions: 0°,45°,90°. Check out: [Step 5 - Servo assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-5:-Servo-assembly)
