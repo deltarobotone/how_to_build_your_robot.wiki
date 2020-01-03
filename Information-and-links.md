@@ -5,6 +5,12 @@ The project is open source and available on Github. You can use your account (or
 
 [>>deltarobotone<<](https://github.com/deltarobotone)
 
+Check out One Smart Control to control the robot with an user friendly interface.
+
+[>>>One Smart Control Desktop Wiki<<<](https://github.com/deltarobotone/one_smart_control_desktop/wiki)
+
+[>>>One Smart Control Mobile Wiki<<<](https://github.com/deltarobotone/one_smart_control_mobile/wiki)
+
 Start new projects, share them and create the world around this robot!
 
 [>>projects<<](https://github.com/deltarobotone/projects)
