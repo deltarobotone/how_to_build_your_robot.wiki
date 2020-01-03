@@ -39,4 +39,4 @@ Please check [your tools](https://github.com/deltarobotone/how_to_build_your_rob
 ***
 ## Congratulations! You have assembled the mechanic successfully!
 
-## [Next -> Information and links](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Information-and-links)
+## [Next -> Full System Demo](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Full-System-Demo)
