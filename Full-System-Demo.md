@@ -35,8 +35,11 @@ First you have to set the robot in remote control mode with the switch on the ci
 Choose between serial mode (usb) and bluetooth (module required). Communication is based on One Easy Protocol. Check out the user friendly interface One Smart Control or use the SDK's for Python or C++ to control the robot directly in your code. Go back with center button.
 
 [>>>One Smart Control Desktop Wiki<<<](https://github.com/deltarobotone/one_smart_control_desktop/wiki)
+
 [>>>One Smart Control Mobile Wiki<<<](https://github.com/deltarobotone/one_smart_control_mobile/wiki)
+
 [>>>One Easy Protocol C++<<<](https://github.com/deltarobotone/one_easy_protocol)
+
 [>>>One Easy Protocol Python<<<](https://github.com/deltarobotone/one-easy-protocol)
 
 # External Motor
@@ -50,4 +53,3 @@ Control an external motor connected on the pinout (M+,M-) of One Circuit Board (
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(10).PNG" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(10).PNG)
 
 This mode is used for servo motor calibration. Press the encoder button to change the angles of the motors. Positions: 0°,45°,90°.
-
