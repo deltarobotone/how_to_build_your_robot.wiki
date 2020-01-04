@@ -16,7 +16,7 @@ Follow the instructions for Full System Demo:
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(6).PNG" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(6).PNG)
 
-Move the robot in it's basic coordinate system called world system. This delta robot has three degrees of freedome means it can be moved along x-,y- and z-axis. Use the Live-Mode of the Full System Demo to learn something about the directions of the axis and the robot working space. If you choose the Live-Mode the robot moves by rotating the encoder clockwise and counterclockwise. To choose the direction press the encoder button. Go back with center button. 
+Move the robot in it's basic coordinate system called world system. This delta robot has three degrees of freedome means it can be moved along x-,y- and z-axis. Use the Live-Mode of the Full System Demo to learn something about the directions of the axis and the robot working space. If you choose the Live-Mode the robot moves by rotating the encoder clockwise and counterclockwise. To choose the direction press the encoder button. Go back with center button. Check out the predefined [workingspace](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Workingspace) of this robot.
 
 # Applications
 
