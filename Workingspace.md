@@ -1,0 +1,3 @@
+Every robot has a limited space which the tool center point (TCP, in the middle of the effector) could move. It's called the workingspace. For this smart little robot the workingspace is not much but enough for some tasks. We limited the workingspace at the standard configuration in four different levels with a specific radius and a specific height. So the robot could not damage by contact the parts of the base or the pillars. 
+
+[<img src="https://github.com/deltarobotone/how_to_build_your_robot/blob/master/deltarobotone/PNG/Workingspace.png" width="400">](https://raw.githubusercontent.com/deltarobotone/how_to_build_your_robot/master/deltarobotone/PNG/Workingspace.png)
