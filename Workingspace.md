@@ -7,7 +7,9 @@ Every robot has a limited space which the tool center point (TCP, in the middle 
 | 3 | 37,5 | 100 | 119.99 |
 | 4 | 15 | 120 | 129.99 |
 
-You could cange the workingspace limits by yourself. Check out the [kinematics example](https://github.com/deltarobotone/one_system_library/blob/master/examples/Kinematics/Kinematics.ino).
+You can use the [workingspace example](https://github.com/deltarobotone/one_system_library/wiki/Workingspace) to move around the working area of the robot.
+
+You could change the workingspace limits by yourself. Check out the [kinematics example](https://github.com/deltarobotone/one_system_library/blob/master/examples/Kinematics/Kinematics.ino).
 
 The next picture discribes the workingspace of the robot:
 
