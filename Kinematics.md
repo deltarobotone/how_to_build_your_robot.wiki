@@ -10,9 +10,9 @@ The following picture explaines the movement of the TCP. The position of the TCP
 
 To move the TCP of the robot we need to define the target position of the robot. We have to define the values for every axis:
 
-posX = forwards(TCPx-)/backwards(TCPx+)</br>
-posY = left(-TCPy)/right(TCPy+)</br>
-posZ = up(TCPz-)/down(TCPz+)</br>
+posX = forwards(TCPx-)/backwards(TCPx+)<\br>
+posY = left(-TCPy)/right(TCPy+)<\br>
+posZ = up(TCPz-)/down(TCPz+)<\br>
 
 Later this are the target position in your robot move function you can use in your code (float posX, float posY, float posZ).
 
