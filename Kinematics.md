@@ -16,7 +16,11 @@ posY = left(-TCPy) / right(TCPy+)
 
 posZ = up(TCPz-) / down(TCPz+)
 
-Later this are the target position in your robot move function you can use in your code (float posX, float posY, float posZ).
+Later this are the target position in your robot move function you can use in your code. We also need the servo motor position to calculate the right servo motor control angle. Let's define a function called "deltakinematic" with the needed parameters:
+
+```c
+deltakinematic(float posX, float posY, float posZ, char servo).
+```
 
 The next picture shows the coorinate systems Robot Root and Tool Center Point, the servo motor, the mounted servolink, two effector links and the effector. For this explanation only one robot arm is visible. There are some lines that form a triangles. This triangles we want to calculate. Our goal is to find out the three angles alpha, beta and the servo control angle gamma.
  
@@ -34,8 +38,11 @@ Joints of endeffector -> TCP: 15 mm
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(7).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(7).png)
 
-The next part is the calculation of the first angle alpha. We have a triangle with a right angle an two given sides. So we can easily use the pythagorean theorem. 
+The next part is the calculation of the first angle alpha. We have a triangle with a right angle an two given sides. So we can easily use the pythagorean theorem. But attention the length of the upper side (length1) depends on the TCPy value (y)
 
+```c
+float length1 = (length.a - length.d + y);
+```
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(8).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(8).png)
 
 
