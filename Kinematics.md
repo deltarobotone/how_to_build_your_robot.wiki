@@ -1,6 +1,6 @@
 This page is about the kinematics of Delta-Robot One. If you want to know something about of the robot movement that means the calculation of the servo angles check out the following explanations. But no worrys! This is not complicated mathematics. The main advantage of this robot is that all things we have to use are basic geometric functions.
 
-Delta-Robot One belongs to the family of parallel robots. A delta robot has three actuated joints (here servo motors) and three degrees of freedome that means the effector/Tool Center Point(TCP) can move in three directions. This delta robot could move on x,y,z-axis of the coordinate system. In other words forwards(x-)/backwards(x+), left(-y)/right(y+) and up(z-)/down(z+).
+Delta-Robot One belongs to the family of parallel robots. A delta robot has three actuated joints (here servo motors) and three degrees of freedome that means the effector/Tool Center Point(TCP) can move in three directions. This delta robot could move on x,y,z-axis of the coordinate system. In other words forwards(x-) / backwards(x+), left(-y) / right(y+) and up(z-) / down(z+).
 
 Moving the robot means changing the position of the Tool Center Point(TCP). The TCP is defined in the middle of the effector (for this robot). If a tool like a gripper or something is mounted on the effector the TCP has to be modified on a real robot.
 
@@ -10,11 +10,11 @@ The following picture explaines the movement of the TCP. The position of the TCP
 
 To move the TCP of the robot we need to define the target position of the robot. We have to define the values for every axis:
 
-posX = forwards(TCPx-)/backwards(TCPx+)
+posX = forwards(TCPx-) / backwards(TCPx+)
 
-posY = left(-TCPy)/right(TCPy+)
+posY = left(-TCPy) / right(TCPy+)
 
-posZ = up(TCPz-)/down(TCPz+)
+posZ = up(TCPz-) / down(TCPz+)
 
 Later this are the target position in your robot move function you can use in your code (float posX, float posY, float posZ).
 
@@ -34,9 +34,11 @@ Joints of endeffector -> TCP: 15 mm
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(7).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(7).png)
 
-
+The next part is the calculation of the first angle alpha. We have a triangle with a right angle an two given sides. So we can easily use the pythagorean theorem. 
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(8).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(8).png)
+
+
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(9).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(9).png)
 
