@@ -38,10 +38,13 @@ Joints of endeffector -> TCP: 15 mm
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(7).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(7).png)
 
-The next part is the calculation of the first angle alpha. We have a triangle with a right angle an two given sides. So we can easily use the pythagorean theorem. But attention the length of the upper side (length1) depends on the TCPy value (y)
+The next part is the calculation of the first angle alpha. We have a triangle with a right angle an two given sides. So we can easily use a trigonomic function. In this case the a arctangent can be used to get the needed angle. The first calculations of lenght1 depends on the given lengths a,d and the goal position of the Tool center Point TCPy (y). The second calculation to get angle alpha is the arctangent function using the goal position of the Tool center Point TCPz (z) and the calculated length1.
+
+Transfering this mathematics to programmcode (arduino c/c++) using the atan2 function of the build in mathematics library. Change the angle form radiant to degree with 360/2*PI.  
 
 ```c
 float length1 = (length.a - length.d + y);
+float alpha = (360.0F / (2.0F * PI))*(atan2(z, length1));
 ```
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(8).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(8).png)
 
