@@ -4,15 +4,15 @@ Delta-Robot One belongs to the family of parallel robots. A delta robot has thre
 
 Moving the robot means changing the position of the Tool Center Point(TCP). The TCP is defined in the middle of the effector. If there is a tool mounted like a gripper or something the TCP has to be modified on a real robot.
 
-The following picture explaines the movement of the TCP. The position of the TCP depends always to the root coordinate system of the robot (Robot Root). In case of Delta-Robot One this system is defined in the middle of the robot body on the level of the servo motor axis.
+The following picture explaines the movement of the TCP. The position of the TCP depends always to the base coordinate system of the robot (Robot Root). In case of Delta-Robot One this system is defined in the middle of the robot body on the level of the servo motor axis.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(11).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(11).png)
 
 To move the TCP of the robot we need to define the target position of the robot. We have to define the values for every axis:
 
-posX = forwards(TCPx-)/backwards(TCPx+)
-posY = left(-TCPy)/right(TCPy+)
-posZ = up(TCPz-)/down(TCPz+)
+posX = forwards(TCPx-)/backwards(TCPx+)</br>
+posY = left(-TCPy)/right(TCPy+)</br>
+posZ = up(TCPz-)/down(TCPz+)</br>
 
 Later this are the target position in your robot move function you can use in your code (float posX, float posY, float posZ).
 
