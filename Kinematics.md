@@ -87,14 +87,18 @@ float DeltaRobot::Move::deltakinematic(float posX, float posY, float posZ, char 
 		z = posZ;
 	}
 
-	float lenght1 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
-	float length2 = (length.a - length.d + y);
-	float length3 = sqrt(pow(length2, 2.0F) + pow(z, 2.0F));
+	float length1 = (length.a - length.d + y);
+        float alpha = (360.0F / (2.0F * PI))*(atan2(z, length1));
 
-	float alpha = (360.0F / (2.0F * PI))*(atan2(z, length2));
-	float gamma = (360.0F / (2.0F * PI))*(acos((pow(lenght1, 2) - pow(length3, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length3 * length.b)));
-	float theta = 180.0F - alpha - gamma;
+	float lenght2 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
 
-	return theta;
+	float length3 = sqrt(pow(length1, 2.0F) + pow(z, 2.0F));
+
+	float beta = (360.0F / (2.0F * PI))*(acos((pow(lenght2, 2) - pow(length3, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length3 * length.b)));
+
+
+	float gamma = 180.0F - alpha - beta;
+
+	return gamma;
 }
 ```
