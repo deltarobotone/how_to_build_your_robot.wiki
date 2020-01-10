@@ -1,4 +1,20 @@
+This page is about the kinematics of Delta-Robot One. If you want to know something about of the robot movement that means the calculation of the servo angles check out the following explenations.
+
+Delta-Robot One belongs to the family of parallel robots. A delta robot has three actuated joints (here servo motors) and three degrees of freedome that means the Effector/Tool Center Point(TCP) can move three directions. This delta robot could move on x,y,z-axis of the coordinate system. In other words forwards(x-)/backwards(x+), left(-y)/right(y+) and up(z-)/down(z+).
+
+Moving the robot means changing the position of the Tool Center Point(TCP). The TCP is defined in the middle of the effector. If there is a tool mounted like a gripper or something the TCP has to be modified on a real robot.
+
+The following picture explaines the movement of the TCP. The position of the TCP depends always to the root coordinate system of the robot (Robot Root). In case of Delta-Robot One this system is defined in the middle of the robot body on the level of the servo motor axis.
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(11).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(11).png)
+
+To move the TCP of the robot we need to define the target position of the robot. We have to define the values for every axis:
+
+posX = forwards(TCPx-)/backwards(TCPx+)
+posY = left(-TCPy)/right(TCPy+)
+posZ = up(TCPz-)/down(TCPz+)
+
+Later this are the target position in your robot move function you can use in your code (float posX, float posY, float posZ).
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(6).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(6).png)
 
