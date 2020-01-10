@@ -45,7 +45,7 @@ float length1 = (length.a - length.d + y);
 ```
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(8).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(8).png)
 
-
+The next angle we want to calculate is beta. In this case we have no right angle so we have to use the cosine theorem. But before we can use this theorem for calculation of an angle it is required to know the length of all three sides.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(9).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(9).png)
 
