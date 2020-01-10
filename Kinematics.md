@@ -22,7 +22,19 @@ The next picture shows the coorinate systems Robot Root and Tool Center Point, t
  
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(6).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(6).png)
 
+First we do the easiest part enter the fix lengths of the robot kinematics. This are the lengths given from the mechanical parts shown in the mechanical drawings:
+
+Robot Root -> Servo motor axis: 31 mm
+
+Servo motor axis -> joints of servolink: 50 mm
+
+Joints of servolink -> joints of endeffector: 90 mm
+
+Joints of endeffector -> TCP: 15 mm
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(7).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(7).png)
+
+
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(8).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(8).png)
 
