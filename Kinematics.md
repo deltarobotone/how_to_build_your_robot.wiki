@@ -1,10 +1,10 @@
-This page is about the kinematics of Delta-Robot One. If you want to know something about of the robot movement that means the calculation of the servo angles check out the following explenations.
+This page is about the kinematics of Delta-Robot One. If you want to know something about of the robot movement that means the calculation of the servo angles check out the following explanations. But no worrys! This is not complicated mathematics. The main advantage of this robot is that all things we have to use are basic geometric functions.
 
-Delta-Robot One belongs to the family of parallel robots. A delta robot has three actuated joints (here servo motors) and three degrees of freedome that means the Effector/Tool Center Point(TCP) can move three directions. This delta robot could move on x,y,z-axis of the coordinate system. In other words forwards(x-)/backwards(x+), left(-y)/right(y+) and up(z-)/down(z+).
+Delta-Robot One belongs to the family of parallel robots. A delta robot has three actuated joints (here servo motors) and three degrees of freedome that means the effector/Tool Center Point(TCP) can move in three directions. This delta robot could move on x,y,z-axis of the coordinate system. In other words forwards(x-)/backwards(x+), left(-y)/right(y+) and up(z-)/down(z+).
 
-Moving the robot means changing the position of the Tool Center Point(TCP). The TCP is defined in the middle of the effector. If there is a tool mounted like a gripper or something the TCP has to be modified on a real robot.
+Moving the robot means changing the position of the Tool Center Point(TCP). The TCP is defined in the middle of the effector (for this robot). If a tool like a gripper or something is mounted on the effector the TCP has to be modified on a real robot.
 
-The following picture explaines the movement of the TCP. The position of the TCP depends always to the base coordinate system of the robot (Robot Root). In case of Delta-Robot One this system is defined in the middle of the robot body on the level of the servo motor axis.
+The following picture explaines the movement of the TCP. The position of the TCP depends always on the base coordinate system of the robot (Robot Root). In case of Delta-Robot One this system is defined in the middle of the robot body on the level of the servo motor axis.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(11).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(11).png)
 
@@ -18,6 +18,8 @@ posZ = up(TCPz-)/down(TCPz+)
 
 Later this are the target position in your robot move function you can use in your code (float posX, float posY, float posZ).
 
+The next picture shows the coorinate systems Robot Root and Tool Center Point, the servo motor, the mounted servolink, two effector links and the effector. For this explanation only one robot arm is visible. There are some lines that form a triangles. This triangles we want to calculate. Our goal is to find out the three angles alpha, beta and the servo control angle gamma.
+ 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(6).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(6).png)
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(7).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(7).png)
