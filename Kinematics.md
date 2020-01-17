@@ -26,6 +26,8 @@ The next picture shows the coorinate systems Robot Root and Tool Center Point, t
  
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(6).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(6).png)
 
+[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(12).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(12).png)
+
 First we do the easiest part enter the fix lengths of the robot kinematics. This are the lengths given from the mechanical parts shown in the mechanical drawings:
 
 Robot Root -> Servo motor axis: 31 mm
@@ -37,6 +39,8 @@ Joints of servolink -> joints of endeffector: 90 mm
 Joints of endeffector -> TCP: 15 mm
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(7).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(7).png)
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(13).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(13).png)
 
 The next part is the calculation of the first angle alpha. We have a triangle with a right angle an two given sides. So we can easily use a trigonomic function. In this case the a arctangent can be used to get the needed angle. The first calculations of lenght1 depends on the given lengths a,d and the goal position of the Tool center Point TCPy (y). The second calculation to get angle alpha is the arctangent function using the goal position of the Tool center Point TCPz (z) and the calculated length1.
 
