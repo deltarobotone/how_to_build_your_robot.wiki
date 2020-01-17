@@ -55,17 +55,14 @@ float length1 = (length.a - length.d + y);
 float alpha = (360.0F / (2.0F * PI))*(atan2(z, length1));
 ```
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(14).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(14).png)
-
-```c
-float lenght2 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
-```
-
 The next angle we want to calculate is beta. In this case we have no right angle so we have to use the cosine theorem. But before we can use this theorem for calculation of an angle it is required to know the length of all three sides.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(9).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(9).png)
 
+[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(14).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(14).png)
+
 ```c
+float lenght2 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
 float length3 = sqrt(pow(length1, 2.0F) + pow(z, 2.0F));
 float beta = (360.0F / (2.0F * PI))*(acos((pow(lenght3, 2) 
 - pow(length2, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length2 * length.b)));
