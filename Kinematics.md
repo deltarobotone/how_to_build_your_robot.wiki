@@ -24,9 +24,7 @@ deltakinematic(float posX, float posY, float posZ, char servo).
 
 The next picture shows the coorinate systems Robot Root and Tool Center Point, the servo motor, the mounted servolink, two effector links and the effector. For this explanation only one robot arm is visible. There are some lines that form a triangles. This triangles we want to calculate. Our goal is to find out the three angles alpha, beta and the servo control angle gamma.
  
-[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(6).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(6).png)
-
-[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(12).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(12).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(17).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(17).png)
 
 First we do the easiest part enter the fix lengths of the robot kinematics. This are the lengths given from the mechanical parts shown in the mechanical drawings:
 
@@ -38,9 +36,7 @@ Joints of servolink -> joints of endeffector: 90 mm
 
 Joints of endeffector -> TCP: 15 mm
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(7).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(7).png)
-
-[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(13).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(13).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(19).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(19).png)
 
 The next part is the calculation of the first angle alpha. We have a triangle with a right angle an two given sides. So we can easily use a trigonomic function. In this case the a arctangent can be used to get the needed angle. The first calculations of lenght1 depends on the given lengths a,d and the goal position of the Tool center Point TCPy (y). The second calculation to get angle alpha is the arctangent function using the goal position of the Tool center Point TCPz (z) and the calculated length1.
 
@@ -57,9 +53,7 @@ float alpha = (360.0F / (2.0F * PI))*(atan2(z, length1));
 
 The next angle we want to calculate is beta. In this case we have no right angle so we have to use the cosine theorem. But before we can use this theorem for calculation of an angle it is required to know the length of all three sides.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(9).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(9).png)
-
-[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(14).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(14).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(18).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(18).png)
 
 ```c
 float lenght2 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
