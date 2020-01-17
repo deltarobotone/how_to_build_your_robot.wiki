@@ -52,11 +52,46 @@ float alpha = (360.0F / (2.0F * PI))*(atan2(z, length1));
 ```
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(8).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(8).png)
 
+[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(15).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(15).png)
+
 The next angle we want to calculate is beta. In this case we have no right angle so we have to use the cosine theorem. But before we can use this theorem for calculation of an angle it is required to know the length of all three sides.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(9).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(9).png)
 
+```c
+	float beta = (360.0F / (2.0F * PI))*(acos((pow(lenght3, 2) - pow(length2, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length2 * length.b)));
+```
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(10).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(10).png)
+
+```c
+float gamma = 180.0F - alpha - beta;
+```
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(16).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(16).png)
+
+```c
+if (servo == 'A')
+	{
+		x = posX;
+		y = posY;
+		z = posZ;
+	}
+
+	if (servo == 'B')
+	{
+		x =  (cos(pi120)*(posX)) + (sin(pi120)*(posY));
+		y = -(sin(pi120)*(posX)) + (cos(pi120)*(posY));
+		z = posZ;
+	}
+
+	if (servo == 'C')
+	{
+		x =  (cos(pi240)*(posX)) + (sin(pi240)*(posY));
+		y = -(sin(pi240)*(posX)) + (cos(pi240)*(posY));
+		z = posZ;
+	}
+```
 
 # Full code: move.cpp
 
@@ -66,9 +101,6 @@ float DeltaRobot::Move::deltakinematic(float posX, float posY, float posZ, char 
 	float x = 0.0F, y = 0.0F, z = 75.0F;
 	float pi120 = 120.0F * (PI / 180.0F);
 	float pi240 = 240.0F * (PI / 180.0F);
-
-	posX =  (cos(PI)*(posX)) + (sin(PI)*(posY));
-	posY = -(sin(PI)*(posX)) + (cos(PI)*(posY));
 
 	if (servo == 'A')
 	{
@@ -91,14 +123,14 @@ float DeltaRobot::Move::deltakinematic(float posX, float posY, float posZ, char 
 		z = posZ;
 	}
 
-	float length1 = (length.a - length.d + y);
+	float length1 = (length.a - length.d - y);
         float alpha = (360.0F / (2.0F * PI))*(atan2(z, length1));
 
 	float lenght2 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
 
 	float length3 = sqrt(pow(length1, 2.0F) + pow(z, 2.0F));
 
-	float beta = (360.0F / (2.0F * PI))*(acos((pow(lenght2, 2) - pow(length3, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length3 * length.b)));
+	float beta = (360.0F / (2.0F * PI))*(acos((pow(lenght3, 2) - pow(length2, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length2 * length.b)));
 
 
 	float gamma = 180.0F - alpha - beta;
