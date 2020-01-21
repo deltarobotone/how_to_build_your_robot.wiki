@@ -78,9 +78,11 @@ At least we have to get the last angle gamma. For this we only need to subtract 
 ```c
 float gamma = 180.0F - alpha - beta;
 ```
-To calculate the control angles for servo motor B and C we only have to transform the given TCP values (posX, posY, posZ) to the other servo motors coordinate systems. This can be done with so called rotation matrices. This matrices only discribes the rotation of x and y values with an given angle. If you rotate a axis it has an sinus and cosine part an so the matrices are contructed. For better unterstanding have a look at (wikipedia)[https://en.wikipedia.org/wiki/Rotation_matrix].
+To calculate the control angles for servo motor B and C we only have to transform the given TCP values (posX, posY, posZ) to the other servo motors coordinate systems. This can be done with so called rotation matrices. This matrices only discribes the rotation of x and y values with an given angle. If you rotate a axis it has an sine and cosine component and so the matrices are contructed. For better unterstanding have a look at [wikipedia](https://en.wikipedia.org/wiki/Rotation_matrix).
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(16).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(16).png)
+
+For our code example we calculate the rotation before we use the basic functions because the are identically after the rotation of the coordinate systems. With an parameter of the deltakinematic function (servo) we can choose the rigth rotation matrice for servo motor A,B and C.
 
 ```c
     if (servo == 'A')
@@ -104,6 +106,8 @@ To calculate the control angles for servo motor B and C we only have to transfor
         z = posZ;
     }
 ```
+
+So now we have calculated all control angles of a Delta-Robot One. The full code is stored in the move.cpp file of the One System Library source code.
 
 # Full code: move.cpp
 
