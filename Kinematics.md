@@ -47,8 +47,9 @@ Transfering this mathematics to programmcode (arduino c/c++) using the atan2 fun
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(15).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(15).png)
 
 ```c
-float length1 = (length.a - length.d + y);
-float alpha = (360.0F / (2.0F * PI))*(atan2(z, length1));
+float length1 = (length.a - length.d - y);
+
+float alpha = (360.0F / (2.0F * PI)) * (atan2(z, length1));
 ```
 
 The next angle we want to calculate is beta. In this case we have no right angle so we have to use the cosine theorem. But before we can use this theorem for calculation of an angle it is required to know the length of all three sides.
@@ -56,10 +57,11 @@ The next angle we want to calculate is beta. In this case we have no right angle
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(18).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(18).png)
 
 ```c
-float lenght2 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
-float length3 = sqrt(pow(length1, 2.0F) + pow(z, 2.0F));
-float beta = (360.0F / (2.0F * PI))*(acos((pow(lenght3, 2) 
-- pow(length2, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length2 * length.b)));
+float length2 = sqrt(pow(length1, 2.0F) + pow(z, 2.0F));
+
+float lenght3 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
+
+float beta = (360.0F / (2.0F * PI)) * (acos((pow(lenght3, 2) - pow(length2, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length2 * length.b)));
 ```
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(10).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(10).png)
@@ -71,26 +73,26 @@ float gamma = 180.0F - alpha - beta;
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(16).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(16).png)
 
 ```c
-if (servo == 'A')
-	{
-		x = posX;
-		y = posY;
-		z = posZ;
-	}
+    if (servo == 'A')
+    {
+        x = posX;
+        y = posY;
+        z = posZ;
+    }
 
-	if (servo == 'B')
-	{
-		x =  (cos(pi120)*(posX)) + (sin(pi120)*(posY));
-		y = -(sin(pi120)*(posX)) + (cos(pi120)*(posY));
-		z = posZ;
-	}
+    if (servo == 'B')
+    {
+        x =  (cos(pi120)*(posX)) + (sin(pi120)*(posY));
+        y = -(sin(pi120)*(posX)) + (cos(pi120)*(posY));
+        z = posZ;
+    }
 
-	if (servo == 'C')
-	{
-		x =  (cos(pi240)*(posX)) + (sin(pi240)*(posY));
-		y = -(sin(pi240)*(posX)) + (cos(pi240)*(posY));
-		z = posZ;
-	}
+    if (servo == 'C')
+    {
+        x =  (cos(pi240)*(posX)) + (sin(pi240)*(posY));
+        y = -(sin(pi240)*(posX)) + (cos(pi240)*(posY));
+        z = posZ;
+    }
 ```
 
 # Full code: move.cpp
@@ -98,43 +100,44 @@ if (servo == 'A')
 ```c
 float DeltaRobot::Move::deltakinematic(float posX, float posY, float posZ, char servo)
 {
-	float x = 0.0F, y = 0.0F, z = 75.0F;
-	float pi120 = 120.0F * (PI / 180.0F);
-	float pi240 = 240.0F * (PI / 180.0F);
+    float x = 0.0F, y = 0.0F, z = 0.0F;
+    float pi120 = 120.0F * (PI / 180.0F);
+    float pi240 = 240.0F * (PI / 180.0F);
 
-	if (servo == 'A')
-	{
-		x = posX;
-		y = posY;
-		z = posZ;
-	}
+    if (servo == 'A')
+    {
+        x = posX;
+        y = posY;
+        z = posZ;
+    }
 
-	if (servo == 'B')
-	{
-		x =  (cos(pi120)*(posX)) + (sin(pi120)*(posY));
-		y = -(sin(pi120)*(posX)) + (cos(pi120)*(posY));
-		z = posZ;
-	}
+    if (servo == 'B')
+    {
+        x =  (cos(pi120)*(posX)) + (sin(pi120)*(posY));
+        y = -(sin(pi120)*(posX)) + (cos(pi120)*(posY));
+        z = posZ;
+    }
 
-	if (servo == 'C')
-	{
-		x =  (cos(pi240)*(posX)) + (sin(pi240)*(posY));
-		y = -(sin(pi240)*(posX)) + (cos(pi240)*(posY));
-		z = posZ;
-	}
+    if (servo == 'C')
+    {
+        x =  (cos(pi240)*(posX)) + (sin(pi240)*(posY));
+        y = -(sin(pi240)*(posX)) + (cos(pi240)*(posY));
+        z = posZ;
+    }
 
-	float length1 = (length.a - length.d - y);
-        float alpha = (360.0F / (2.0F * PI))*(atan2(z, length1));
+    float length1 = (length.a - length.d - y);
 
-	float lenght2 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
+    float alpha = (360.0F / (2.0F * PI)) * (atan2(z, length1));
 
-	float length3 = sqrt(pow(length1, 2.0F) + pow(z, 2.0F));
+    float length2 = sqrt(pow(length1, 2.0F) + pow(z, 2.0F));
 
-	float beta = (360.0F / (2.0F * PI))*(acos((pow(lenght3, 2) - pow(length2, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length2 * length.b)));
+    float lenght3 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
 
+    float beta = (360.0F / (2.0F * PI)) * (acos((pow(lenght3, 2) - pow(length2, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length2 * length.b)));
 
-	float gamma = 180.0F - alpha - beta;
+    float gamma = 180.0F - alpha - beta;
 
-	return gamma;
+    return gamma;
 }
+
 ```
