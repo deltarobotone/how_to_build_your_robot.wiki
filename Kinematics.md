@@ -58,19 +58,27 @@ The next angle we want to calculate is beta. In this case we have no right angle
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(18).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(18).png)
 
+First we can easily calculate the length 2 and 3 because they have an right angle and 2 sides of the triangles are given. So we use the pythagorean theorem to get the needed lengths.
+
 ```c
 float length2 = sqrt(pow(length1, 2.0F) + pow(z, 2.0F));
 
 float lenght3 = sqrt(pow(length.c, 2.0F) - pow(x, 2.0F));
+```
+After that we use the cosine theorem to get the angle beta.
 
+```c
 float beta = (360.0F / (2.0F * PI)) * (acos((pow(lenght3, 2) - pow(length2, 2.0F) - pow(length.b, 2.0F)) / (-2.0F * length2 * length.b)));
 ```
+
+At least we have to get the last angle gamma. For this we only need to subtract the calculated angles alpha and beta from 180 degrees. Now we can control the first servo motor A of a Delta-Robot One.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(10).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(10).png)
 
 ```c
 float gamma = 180.0F - alpha - beta;
 ```
+To calculate the control angles for servo motor B and C we only have to transform the given TCP values (posX, posY, posZ) to the other servo motors coordinate systems. This can be done with so called rotation matrices. This matrices only discribes the rotation of x and y values with an given angle. If you rotate a axis it has an sinus and cosine part an so the matrices are contructed. For better unterstanding have a look at (wikipedia)[https://en.wikipedia.org/wiki/Rotation_matrix].
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/mechanic_drawings/mechanic_drawings%20(16).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_drawings/mechanic_drawings%20(16).png)
 
