@@ -30,10 +30,12 @@
 
 We change the servo motor from Tower Pro MG91 to MG92B because of the availibility. Adafruit Industries provide this motor and so you can easily get this part from providers like mouser, conrad and so on. The form factor is the same and the torque a little bit higher so all in all it is an atvantage to use this servo motor.
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(25).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(25).PNG)
-[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(26).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(26).PNG)
-[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(27).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(27).PNG)
-[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(28).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(28).PNG)
+Tower Pro MG92B<br>Gear: Metal<br>Dimension: 22.8x12x31 mm<br>Torque: 3.1kg/cm (4.8v)<br>Speed: 0.13sec/60degree (4.8v)<br>Voltage: 4.8~6.6v
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(25).PNG" width="150">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(25).PNG)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(26).PNG" width="150">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(26).PNG)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(27).PNG" width="150">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(27).PNG)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(28).PNG" width="150">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(28).PNG)
 
 # Bluetooth-Modules (Optional)
 This robot could be used with two kinds of Bluetooth-Modules. The Version HM-10 is needed for the communication to newer devices because they don't support Bluetooth 2.0 anymore. If you want to develop an application for apple devices you have to choose the HM-10. It's more complex to develop an BLE application so the robot supports the HC-05 Bluetooth-Module for a quite easier usage. The HC-05 is more common so there are more tutorials and examples availible. You could choose your way to communicate with this robot because ist optional and pluggable. The easy protocol which the robot use to transfer the data is still the same on booth modultypes because the two modules convert the Bluetoothsignal to an "arduino friendly" serial communication the protocol is based of.
