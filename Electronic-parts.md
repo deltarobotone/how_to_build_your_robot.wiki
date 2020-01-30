@@ -2,24 +2,26 @@
 
 There are many options to get a circuit board from the internet. We checked two ways to get this board. In the history of developing Delta-Robot One the PCB was produced by beta-layout.com so we can recommend this shop because of the excellent quality and a professional way to get it. A quite easier and a little bit cheaper way is to use the service from aisler.com. We uploaded our boarddesing to the aisler.com page. So you only have to follow the link and create an account to order the board for a good price.
 
-Option aisler.com: >>>Use this link to get the board<<<
+***Option aisler.com: [>>>Use this link to get the board<<<](https://aisler.net/p/HROBTLJE)***
 
-Option beta-layout:
-To get the One Circuit Board PCB of Delta-robot One from beta-layout go to https://us.beta-layout.com/pcb/ upload the Extended Gerber RS-274X and take the requiered configurations on the page. It is recommended to use the basic and prefilled configuration from beta-layout.
+***Option beta-layout:***
+<br>
+To get the One Circuit Board PCB of Delta-robot One from beta-layout go to [https://us.beta-layout.com/pcb/](https://us.beta-layout.com/pcb/) upload the [Extended Gerber RS-274X](https://github.com/deltarobotone/hardware_parts/tree/master/Circuit_Board/Extended_Gerber_RS-274X) and take the requiered configurations on the page. It is recommended to use the basic and prefilled configuration from beta-layout.
+<br>
 
-Configuration:
-Rigid PCB with 2-Layers
+Configuration:<br>
+Rigid PCB with 2-Layers<br>
+<br>
 
+Dimensions:<br>
+Length in inches: 3.94<br>
+Width in inches: 3.94<br>
+Silkscreen: yes on both sides<br>
+<br>
 
-Dimensions:
-Length in inches: 3.94
-Width in inches: 3.94
-Silkscreen: yes on both sides
-
-
-Material:
-FR4, 35 µm Cu, 0.0629 inch
-
+Material:<br>
+FR4, 35 µm Cu, 0.0629 inch<br>
+<br>
 
 | Number | Part | Image | Information |
 | --- | --- | --- | --- |
