@@ -23,6 +23,8 @@ Material:<br>
 FR4, 35 µm Cu, 0.0629 inch<br>
 <br>
 
+***[>>>Partlist with links follow this link<<](https://github.com/deltarobotone/hardware_parts/wiki/Electronic-parts)***
+
 | Number | Part | Image | Information |
 | --- | --- | --- | --- |
 | 1x | One Circuit Board|[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(1).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_assembly/circuit_board_assembly%20(1).PNG)|Open Source Circuit Board for Delta-Robot One|
