@@ -23,7 +23,7 @@ Material:<br>
 FR4, 35 µm Cu, 0.0629 inch<br>
 <br>
 
-#[>>>Partlist with links follow this link<<](https://github.com/deltarobotone/hardware_parts/wiki/Electronic-parts)
+# [>>>Partlist with links follow this link<<](https://github.com/deltarobotone/hardware_parts/wiki/Electronic-parts)
 
 | Number | Part | Image | Information |
 | --- | --- | --- | --- |
