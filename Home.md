@@ -1,7 +1,7 @@
 # How to build your robot?
 Delta-Robot One is designed as a kit. You have to do some assembly steps on your own. 
 
-The layer system of the body and a clickable mechanical solution make the assembly fast and easy. A structured circuit board makes the soldering more comfortable. Choose the colour   of some parts to give the robot an individual look. 
+The layer system of the body and a clickable mechanical solution make the assembly fast and easy. A structured circuit board makes the soldering more comfortable. Choose the colour of some parts to give the robot an individual look. 
 
 All in all building the robot provides you with a short practical, educational and interesting experience.
 
